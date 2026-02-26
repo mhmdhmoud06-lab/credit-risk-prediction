@@ -1,0 +1,5 @@
+1_open terminal or cmd
+2_cd C:/Users/user/Desktop/credit-risk-prediction
+3_streamlit run your_filename.py ( app.py)
+4_ if an email word appeared press enter
+5_site will be launched
